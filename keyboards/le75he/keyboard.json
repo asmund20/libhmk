@@ -15,13 +15,13 @@
   },
   "hardware": {
     "hse_value": 16000000,
-    "driver": "stm32f446xx"
+    "driver": "at32f405xx"
   },
   "analog": {
     "invert_adc": true,
     "mux": {
-      "select": ["C13", "C14", "C15"],
-      "input": ["A0", "A1", "A2", "A3", "A4", "A5", "A6", "A7", "B0"],
+      "select": ["C1", "C2", "C3"],
+      "input": ["A3", "A4", "A5", "A6", "A7", "C4", "C5", "B0", "B1", "A2"],
       "matrix": [
         [ 3,  2,  1,  4,  5,  8,  6,  7],
         [15, 14, 13,  0,  9, 12, 10, 11],
