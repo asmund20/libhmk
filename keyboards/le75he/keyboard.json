@@ -14,7 +14,7 @@
     "num_advanced_keys": 64
   },
   "hardware": {
-    "hse_value": 16000000,
+    "hse_value": 12000000,
     "driver": "at32f405xx"
   },
   "analog": {
